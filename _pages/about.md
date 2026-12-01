@@ -18,6 +18,7 @@ Wechat: SpidyWWW666
 ---
 
 ## 🔥 News
+- **[2026.12]** <a href="https://thu-wangmx.github.io/st-wam/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">ST-WAM</a> is accepted to AAAI 2027.
 - **[2026.10]** We release <a href="https://enyi-bean.github.io/TacDyn-WAM-Page/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">TacDyn-WAM</a>, with the <a href="https://arxiv.org/abs/2610.00638" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">paper</a> available.
 - **[2026.08]** <a href="https://softvtbench.github.io/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">SoftVTBench</a> is accepted to the <a href="https://trustworthy-world-models.github.io/ECCV2026/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">Safe World Models for Trustworthy Embodied AI Workshop @ ECCV 2026</a> as an <span style="color: #0066cc; font-weight: 700;">Oral Presentation</span>.
 - **[2026.08]** We release <a href="https://thu-wangmx.github.io/st-wam/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">ST-WAM</a>, with <a href="https://arxiv.org/abs/2607.28993" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">paper</a> and <a href="https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">code</a> available.
@@ -209,7 +210,7 @@ Wechat: SpidyWWW666
     <div style="font-size: 1.05em;">
       <b>Mingxin Wang</b>, Bin Hu, Bin Qian, Kaitao Jiang, Haoning Wu, Feng Yan, Bowen Jing, Ruiyang Hao, Enyi Wang, Kangning Niu, Yandan Yang, Mu Xu, Yan Wang, Houde Liu<sup>*</sup>, Tianlun Li<sup>*</sup><br>
       <span style="color: #666;"><sup>*</sup> Corresponding author</span><br>
-      <i>arXiv preprint</i><br>
+      <i>Accepted to AAAI 2027</i><br>
       <a href="https://arxiv.org/abs/2607.28993" target="_blank" rel="noopener noreferrer">arXiv</a> /
       <a href="https://thu-wangmx.github.io/st-wam/" target="_blank" rel="noopener noreferrer">Website</a> /
       <a href="https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model" target="_blank" rel="noopener noreferrer">Code</a> /
