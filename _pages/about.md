@@ -18,6 +18,7 @@ Wechat: SpidyWWW666
 ---
 
 ## 🔥 News
+- **[2026.12]** We release <a href="https://thu-wangmx.github.io/MemE-WAM/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">MemE-WAM</a>, with the <a href="https://arxiv.org/abs/2612.03426" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">paper</a> available.
 - **[2026.12]** <a href="https://thu-wangmx.github.io/st-wam/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">ST-WAM</a> is accepted to AAAI 2027.
 - **[2026.10]** We release <a href="https://enyi-bean.github.io/TacDyn-WAM-Page/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">TacDyn-WAM</a>, with the <a href="https://arxiv.org/abs/2610.00638" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">paper</a> available.
 - **[2026.08]** <a href="https://softvtbench.github.io/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">SoftVTBench</a> is accepted to the <a href="https://trustworthy-world-models.github.io/ECCV2026/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: none; font-weight: 700;">Safe World Models for Trustworthy Embodied AI Workshop @ ECCV 2026</a> as an <span style="color: #0066cc; font-weight: 700;">Oral Presentation</span>.
@@ -187,6 +188,21 @@ Wechat: SpidyWWW666
 </div>
 
 <div id="publication-list">
+
+<div id="meme-wam" class="publication-item is-representative" style="display: flex; align-items: flex-start; margin-bottom: 32px; gap: 30px;">
+  <img src="https://thu-wangmx.github.io/MemE-WAM/assets/images/method.webp" alt="MemE-WAM architecture" style="width: 240px; height: 160px; object-fit: contain; background: #fff; flex-shrink: 0; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+  <div style="flex: 1;">
+    <div style="font-weight: bold; font-size: 1.25em; line-height: 1.3; margin-bottom: 6px;"><a href="https://arxiv.org/abs/2612.03426" target="_blank" rel="noopener noreferrer" style="color: #D9534F; text-decoration: none;">MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision</a></div>
+    <div style="font-size: 1.05em;">
+      <b>Mingxin Wang</b>, Enyi Wang, Yikun Wang, Haoning Wu, Chuxi Xu, Bowen Jing, Bin Qian, Yingdong Hu, Yan Wang<sup>*</sup>, Houde Liu<sup>*</sup><br>
+      <span style="color: #666;"><sup>*</sup> Corresponding author</span><br>
+      <i>arXiv preprint</i><br>
+      <a href="https://arxiv.org/abs/2612.03426" target="_blank" rel="noopener noreferrer">arXiv</a> /
+      <a href="https://thu-wangmx.github.io/MemE-WAM/" target="_blank" rel="noopener noreferrer">Website</a><br>
+      <p style="margin-top: 8px; color: #555; line-height: 1.5;">Combines multiscale visual memory with training-only latent transition supervision for memory-dependent robotic manipulation, preserving task-relevant history while improving inference efficiency.</p>
+    </div>
+  </div>
+</div>
 
 <div id="tacdyn-wam" class="publication-item is-representative" style="display: flex; align-items: flex-start; margin-bottom: 32px; gap: 30px;">
   <img src="/images/tacdyn-wam.png" alt="TacDyn-WAM architecture" style="width: 240px; height: 160px; object-fit: contain; background: #fff; flex-shrink: 0; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
@@ -404,3 +420,4 @@ Wechat: SpidyWWW666
 - **Robotic Grasping & Control**: AnyGrasp, Impedance/Admittance/Hybrid force-position control, NURBS Trajectory Planning.
 - **Simulation & Real-world Deployment**: ROS/ROS2, Franka, UR5e, Flexiv, MuJoCo, Isaac Sim.
 - **Programming**: Python (PyTorch).
+
