@@ -56,7 +56,7 @@ Wechat: SpidyWWW666
       <strong>Nanjing University of Aeronautics and Astronautics</strong> | B.Eng. in Robotics Engineering <br>
       <em>2021.09 - 2025.06</em>
       <ul>
-        <li>Rank: 1/520 (First in college)</li>
+        <li>Rank: 1/34 (First in major)</li>
         <li>Research focus: Robot compliance control</li>
       </ul>
     </td>
@@ -420,4 +420,5 @@ Wechat: SpidyWWW666
 - **Robotic Grasping & Control**: AnyGrasp, Impedance/Admittance/Hybrid force-position control, NURBS Trajectory Planning.
 - **Simulation & Real-world Deployment**: ROS/ROS2, Franka, UR5e, Flexiv, MuJoCo, Isaac Sim.
 - **Programming**: Python (PyTorch).
+
 
