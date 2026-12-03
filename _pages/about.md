@@ -147,47 +147,24 @@ Wechat: SpidyWWW666
 ## 📝 Publications
 
 <style>
-  .publication-filter {
-    display: inline-flex;
-    margin: 4px 0 26px;
-    padding: 3px;
-    gap: 3px;
-    border: 1px solid #d8e2ec;
-    border-radius: 7px;
-    background: #f7f9fb;
+  .publication-category { margin: 0 0 36px; }
+  .publication-category-title {
+    margin: 0 0 24px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #d8e2ec;
+    color: #34495e;
+    font-size: 1.2em;
+    font-weight: 700;
   }
-  .publication-filter button {
-    border: 0;
-    border-radius: 5px;
-    padding: 7px 13px;
-    background: transparent;
-    color: #59636e;
-    font: inherit;
-    font-weight: 600;
-    line-height: 1.2;
-    cursor: pointer;
-  }
-  .publication-filter button:hover { color: #0066cc; }
-  .publication-filter button[aria-pressed="true"] {
-    background: #fff;
-    color: #0066cc;
-    box-shadow: 0 1px 4px rgba(31, 50, 69, 0.14);
-  }
-  #publication-list:not(.show-all) .publication-item:not(.is-representative) {
-    display: none !important;
-  }
-  @media (max-width: 480px) {
-    .publication-filter { display: flex; width: 100%; }
-    .publication-filter button { flex: 1; padding-right: 8px; padding-left: 8px; }
-  }
+  .publication-category-count { color: #77838f; font-size: 0.8em; font-weight: 400; }
+  details.publication-category > summary { cursor: pointer; }
+  details.publication-category > summary:hover { color: #0066cc; }
 </style>
 
-<div class="publication-filter" role="group" aria-label="Filter publications">
-  <button type="button" data-publication-filter="representative" aria-pressed="true">Representative</button>
-  <button type="button" data-publication-filter="all" aria-pressed="false">All Publications</button>
-</div>
-
 <div id="publication-list">
+
+<section id="world-action-models" class="publication-category">
+<h3 class="publication-category-title">World Action Models <span class="publication-category-count">(4)</span></h3>
 
 <div id="meme-wam" class="publication-item is-representative" style="display: flex; align-items: flex-start; margin-bottom: 32px; gap: 30px;">
   <img src="https://thu-wangmx.github.io/MemE-WAM/assets/images/method.webp" alt="MemE-WAM architecture" style="width: 240px; height: 160px; object-fit: contain; background: #fff; flex-shrink: 0; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
@@ -200,21 +177,6 @@ Wechat: SpidyWWW666
       <a href="https://arxiv.org/abs/2612.03426" target="_blank" rel="noopener noreferrer">arXiv</a> /
       <a href="https://thu-wangmx.github.io/MemE-WAM/" target="_blank" rel="noopener noreferrer">Website</a><br>
       <p style="margin-top: 8px; color: #555; line-height: 1.5;">Combines multiscale visual memory with training-only latent transition supervision for memory-dependent robotic manipulation, preserving task-relevant history while improving inference efficiency.</p>
-    </div>
-  </div>
-</div>
-
-<div id="tacdyn-wam" class="publication-item is-representative" style="display: flex; align-items: flex-start; margin-bottom: 32px; gap: 30px;">
-  <img src="/images/tacdyn-wam.png" alt="TacDyn-WAM architecture" style="width: 240px; height: 160px; object-fit: contain; background: #fff; flex-shrink: 0; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
-  <div style="flex: 1;">
-    <div style="font-weight: bold; font-size: 1.25em; line-height: 1.3; margin-bottom: 6px;"><a href="https://arxiv.org/abs/2610.00638" target="_blank" rel="noopener noreferrer" style="color: #D9534F; text-decoration: none;">TacDyn-WAM: Learning Implicit Tactile Dynamics in a Heterogeneous Visuo-Tactile World Action Model</a></div>
-    <div style="font-size: 1.05em;">
-      Enyi Wang, <b>Mingxin Wang</b>, Quan Shi, Hetian Guo, Hongyu Wang, Xi Wang, Bin Qian, Yupeng Zheng, Wenxuan Song, Houde Liu, Yong Xu, Cheng Chi, Wenchao Ding, Yilun Chen, Yan Wang<sup>*</sup><br>
-      <span style="color: #666;"><sup>*</sup> Corresponding author</span><br>
-      <i>arXiv preprint</i><br>
-      <a href="https://arxiv.org/abs/2610.00638" target="_blank" rel="noopener noreferrer">arXiv</a> /
-      <a href="https://enyi-bean.github.io/TacDyn-WAM-Page/" target="_blank" rel="noopener noreferrer">Website</a><br>
-      <p style="margin-top: 8px; color: #555; line-height: 1.5;">Introduces a heterogeneous visuo-tactile world action model that predicts multi-horizon tactile dynamics in a learned representation space, improving contact-rich manipulation without reconstructing future tactile images.</p>
     </div>
   </div>
 </div>
@@ -236,20 +198,17 @@ Wechat: SpidyWWW666
   </div>
 </div>
 
-<div class="publication-item is-representative" style="display: flex; align-items: flex-start; margin-bottom: 32px; gap: 30px;">
-  <img src="/images/softvtbench.png" alt="SoftVTBench" style="width: 240px; height: 160px; object-fit: contain; background: #fff; flex-shrink: 0; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+<div id="tacdyn-wam" class="publication-item is-representative" style="display: flex; align-items: flex-start; margin-bottom: 32px; gap: 30px;">
+  <img src="/images/tacdyn-wam.png" alt="TacDyn-WAM architecture" style="width: 240px; height: 160px; object-fit: contain; background: #fff; flex-shrink: 0; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
   <div style="flex: 1;">
-    <div style="font-weight: bold; font-size: 1.25em; line-height: 1.3; margin-bottom: 6px;"><a href="https://arxiv.org/abs/2608.18701" target="_blank" rel="noopener noreferrer" style="color: #D9534F; text-decoration: none;">SoftVTBench: A Safety-Aware Visuo-Tactile Benchmark for Physically Constrained Robotic Manipulation of Deformable Objects</a></div>
+    <div style="font-weight: bold; font-size: 1.25em; line-height: 1.3; margin-bottom: 6px;"><a href="https://arxiv.org/abs/2610.00638" target="_blank" rel="noopener noreferrer" style="color: #D9534F; text-decoration: none;">TacDyn-WAM: Learning Implicit Tactile Dynamics in a Heterogeneous Visuo-Tactile World Action Model</a></div>
     <div style="font-size: 1.05em;">
-      Bowen Jing<sup>&dagger;</sup>, <b>Mingxin Wang<sup>&dagger;</sup></b>, Ruiyang Hao, Chenchen Ge, Hanwen Shen, Junjie He, Yang Cui, Yiming Hou, Weitao Zhou<sup>*</sup>, Jiawei Wang, Minglei Li, Dandan Zhang, Ding Zhao, Houde Liu, Xiaofan Li, Si Liu, Ping Luo, Haibao Yu<sup>*</sup><br>
-      <span style="color: #666;"><sup>&dagger;</sup> Equal contribution; <sup>*</sup> Corresponding author</span><br>
+      Enyi Wang, <b>Mingxin Wang</b>, Quan Shi, Hetian Guo, Hongyu Wang, Xi Wang, Bin Qian, Yupeng Zheng, Wenxuan Song, Houde Liu, Yong Xu, Cheng Chi, Wenchao Ding, Yilun Chen, Yan Wang<sup>*</sup><br>
+      <span style="color: #666;"><sup>*</sup> Corresponding author</span><br>
       <i>arXiv preprint</i><br>
-      <a href="https://arxiv.org/abs/2608.18701" target="_blank" rel="noopener noreferrer">arXiv</a> /
-      <a href="https://github.com/TuojingAI/SoftVTBench" target="_blank" rel="noopener noreferrer">Code</a> /
-      <a href="https://softvtbench.github.io/" target="_blank" rel="noopener noreferrer">Website</a> /
-      <a href="https://huggingface.co/datasets/Arthur12137/SoftVTBench" target="_blank" rel="noopener noreferrer">Dataset (Hugging Face)</a> /
-      <a href="https://modelscope.cn/datasets/Arthur12137/SoftVTBench" target="_blank" rel="noopener noreferrer">Dataset (ModelScope)</a><br>
-      <p style="margin-top: 8px; color: #555; line-height: 1.5;">Introduces a safety-aware visuo-tactile benchmark for deformable object manipulation, evaluating both task success and physically safe interaction under contact-rich constraints.</p>
+      <a href="https://arxiv.org/abs/2610.00638" target="_blank" rel="noopener noreferrer">arXiv</a> /
+      <a href="https://enyi-bean.github.io/TacDyn-WAM-Page/" target="_blank" rel="noopener noreferrer">Website</a><br>
+      <p style="margin-top: 8px; color: #555; line-height: 1.5;">Introduces a heterogeneous visuo-tactile world action model that predicts multi-horizon tactile dynamics in a learned representation space, improving contact-rich manipulation without reconstructing future tactile images.</p>
     </div>
   </div>
 </div>
@@ -266,6 +225,28 @@ Wechat: SpidyWWW666
       <a href="https://amap-cvlab.github.io/ABot-Manipulation/" target="_blank" rel="noopener noreferrer">Website</a> /
       <a href="https://huggingface.co/acvlab" target="_blank" rel="noopener noreferrer">Model Weights</a><br>
       <p style="margin-top: 8px; color: #555; line-height: 1.5;">Presents a unified world action model for mobility-and-manipulation tasks with temporal, action-space, and train-test alignment.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="force-tactile-feedback" class="publication-category">
+<h3 class="publication-category-title">Force and Tactile Feedback <span class="publication-category-count">(3)</span></h3>
+
+<div class="publication-item is-representative" style="display: flex; align-items: flex-start; margin-bottom: 32px; gap: 30px;">
+  <img src="/images/softvtbench.png" alt="SoftVTBench" style="width: 240px; height: 160px; object-fit: contain; background: #fff; flex-shrink: 0; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+  <div style="flex: 1;">
+    <div style="font-weight: bold; font-size: 1.25em; line-height: 1.3; margin-bottom: 6px;"><a href="https://arxiv.org/abs/2608.18701" target="_blank" rel="noopener noreferrer" style="color: #D9534F; text-decoration: none;">SoftVTBench: A Safety-Aware Visuo-Tactile Benchmark for Physically Constrained Robotic Manipulation of Deformable Objects</a></div>
+    <div style="font-size: 1.05em;">
+      Bowen Jing<sup>&dagger;</sup>, <b>Mingxin Wang<sup>&dagger;</sup></b>, Ruiyang Hao, Chenchen Ge, Hanwen Shen, Junjie He, Yang Cui, Yiming Hou, Weitao Zhou<sup>*</sup>, Jiawei Wang, Minglei Li, Dandan Zhang, Ding Zhao, Houde Liu, Xiaofan Li, Si Liu, Ping Luo, Haibao Yu<sup>*</sup><br>
+      <span style="color: #666;"><sup>&dagger;</sup> Equal contribution; <sup>*</sup> Corresponding author</span><br>
+      <i>arXiv preprint</i><br>
+      <a href="https://arxiv.org/abs/2608.18701" target="_blank" rel="noopener noreferrer">arXiv</a> /
+      <a href="https://github.com/TuojingAI/SoftVTBench" target="_blank" rel="noopener noreferrer">Code</a> /
+      <a href="https://softvtbench.github.io/" target="_blank" rel="noopener noreferrer">Website</a> /
+      <a href="https://huggingface.co/datasets/Arthur12137/SoftVTBench" target="_blank" rel="noopener noreferrer">Dataset (Hugging Face)</a> /
+      <a href="https://modelscope.cn/datasets/Arthur12137/SoftVTBench" target="_blank" rel="noopener noreferrer">Dataset (ModelScope)</a><br>
+      <p style="margin-top: 8px; color: #555; line-height: 1.5;">Introduces a safety-aware visuo-tactile benchmark for deformable object manipulation, evaluating both task success and physically safe interaction under contact-rich constraints.</p>
     </div>
   </div>
 </div>
@@ -300,6 +281,10 @@ Wechat: SpidyWWW666
     </div>
   </div>
 </div>
+</section>
+
+<details id="other-publications" class="publication-category">
+<summary class="publication-category-title">Others <span class="publication-category-count">(4)</span></summary>
 
 <div class="publication-item" style="display: flex; align-items: flex-start; margin-bottom: 32px; gap: 30px;">
   <img src="/images/rrrr.png" alt="RRRR" style="width: 240px; height: 160px; object-fit: contain; background: #fff; flex-shrink: 0; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
@@ -353,25 +338,9 @@ Wechat: SpidyWWW666
     </div>
   </div>
 </div>
+</details>
 
 </div>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    var list = document.getElementById('publication-list');
-    var buttons = document.querySelectorAll('[data-publication-filter]');
-
-    buttons.forEach(function (button) {
-      button.addEventListener('click', function () {
-        var showAll = button.getAttribute('data-publication-filter') === 'all';
-        list.classList.toggle('show-all', showAll);
-        buttons.forEach(function (item) {
-          item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
-        });
-      });
-    });
-  });
-</script>
 ---
 
 
@@ -420,5 +389,6 @@ Wechat: SpidyWWW666
 - **Robotic Grasping & Control**: AnyGrasp, Impedance/Admittance/Hybrid force-position control, NURBS Trajectory Planning.
 - **Simulation & Real-world Deployment**: ROS/ROS2, Franka, UR5e, Flexiv, MuJoCo, Isaac Sim.
 - **Programming**: Python (PyTorch).
+
 
 
