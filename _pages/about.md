@@ -163,8 +163,8 @@ Wechat: SpidyWWW666
 
 <div id="publication-list">
 
-<section id="world-action-models" class="publication-category">
-<h3 class="publication-category-title">World Action Models <span class="publication-category-count">(4)</span></h3>
+<details id="world-action-models" class="publication-category" open>
+<summary class="publication-category-title">World Action Models <span class="publication-category-count">(4)</span></summary>
 
 <div id="meme-wam" class="publication-item is-representative" style="display: flex; align-items: flex-start; margin-bottom: 32px; gap: 30px;">
   <img src="https://thu-wangmx.github.io/MemE-WAM/assets/images/method.webp" alt="MemE-WAM architecture" style="width: 240px; height: 160px; object-fit: contain; background: #fff; flex-shrink: 0; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
@@ -228,10 +228,10 @@ Wechat: SpidyWWW666
     </div>
   </div>
 </div>
-</section>
+</details>
 
-<section id="force-tactile-feedback" class="publication-category">
-<h3 class="publication-category-title">Force and Tactile Feedback <span class="publication-category-count">(3)</span></h3>
+<details id="force-tactile-feedback" class="publication-category" open>
+<summary class="publication-category-title">Force and Tactile Feedback <span class="publication-category-count">(3)</span></summary>
 
 <div class="publication-item is-representative" style="display: flex; align-items: flex-start; margin-bottom: 32px; gap: 30px;">
   <img src="/images/softvtbench.png" alt="SoftVTBench" style="width: 240px; height: 160px; object-fit: contain; background: #fff; flex-shrink: 0; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
@@ -281,7 +281,7 @@ Wechat: SpidyWWW666
     </div>
   </div>
 </div>
-</section>
+</details>
 
 <details id="other-publications" class="publication-category">
 <summary class="publication-category-title">Others <span class="publication-category-count">(4)</span></summary>
@@ -389,6 +389,7 @@ Wechat: SpidyWWW666
 - **Robotic Grasping & Control**: AnyGrasp, Impedance/Admittance/Hybrid force-position control, NURBS Trajectory Planning.
 - **Simulation & Real-world Deployment**: ROS/ROS2, Franka, UR5e, Flexiv, MuJoCo, Isaac Sim.
 - **Programming**: Python (PyTorch).
+
 
 
 
